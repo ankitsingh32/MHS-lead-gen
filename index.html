@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Get UGC Videos, Creative Ads & Influencer Marketing for your brand. My Haul Store — India's #1 Content & Influencer Marketing Agency. 1500+ brands. 30k+ creators."/>
+<meta property="og:title" content="Grow Your Brand with MHS — The Powerful Ads"/>
+<meta property="og:description" content="UGC Videos · Creative Ad Shoots · Influencer Marketing · Performance Marketing. Trusted by Amazon, Flipkart, Mamaearth & 1500+ brands."/>
+<meta property="og:image" content="https://www.myhaulstore.com/media/new-logo/MHS-LOGO-header.png"/>
+<title>MHS — The Powerful Ads | Get a Free Strategy Call</title>
+<link rel="icon" href="https://www.myhaulstore.com/media/new-logo/MHS-LOGO-header.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style>
+/* ============================================================
+   MYHAULSTORE — THE POWERFUL ADS  |  Lead Generator
+   Replace these 3 values before going live:
+   EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY
+   ============================================================ */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --brand:#FF3D00;
+  --brand-dark:#CC2F00;
+  --gold:#FFB700;
+  --dark:#0D0D0D;
+  --dark2:#161616;
+  --dark3:#1F1F1F;
+  --border:#2A2A2A;
+  --muted:#888;
+  --light:#F5F5F0;
+  --white:#FFFFFF;
+  --success:#22C55E;
+  --ff:'Plus Jakarta Sans',sans-serif;
+  --ffh:'Bebas Neue',sans-serif;
+  --radius:12px;
+  --radius-sm:8px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--ff);
+  background:var(--dark);
+  color:var(--white);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* ─── NAV ─────────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem 2rem;
+  background:rgba(13,13,13,0.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo img{height:32px}
+.nav-tag{
+  font-family:var(--ffh);font-size:13px;letter-spacing:.12em;
+  color:var(--brand);background:rgba(255,61,0,.1);
+  padding:3px 10px;border-radius:4px;
+}
+.nav-cta{
+  font-family:var(--ff);font-size:13px;font-weight:600;
+  background:var(--brand);color:var(--white);
+  border:none;padding:8px 20px;border-radius:6px;cursor:pointer;
+  text-decoration:none;transition:.2s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--brand-dark)}
+
+/* ─── HERO ────────────────────────────── */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:7rem 2rem 4rem;
+  position:relative;overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 60% 40%,rgba(255,61,0,.12) 0%,transparent 70%),
+             radial-gradient(ellipse 40% 40% at 20% 80%,rgba(255,183,0,.06) 0%,transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;align-items:center;max-width:1200px;margin:0 auto;width:100%;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(255,183,0,.12);color:var(--gold);
+  border:1px solid rgba(255,183,0,.25);
+  padding:5px 14px;border-radius:20px;margin-bottom:1.25rem;
+}
+.hero-badge span{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+h1{
+  font-family:var(--ffh);font-size:clamp(44px,5.5vw,76px);
+  line-height:.95;letter-spacing:.015em;margin-bottom:1.25rem;
+}
+h1 .accent{color:var(--brand)}
+h1 .gold{color:var(--gold)}
+.hero-sub{
+  font-size:16px;color:rgba(255,255,255,.65);line-height:1.7;
+  max-width:480px;margin-bottom:2rem;
+}
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2.5rem}
+.pill{
+  font-size:12px;font-weight:500;
+  background:var(--dark3);border:1px solid var(--border);
+  padding:6px 14px;border-radius:20px;color:rgba(255,255,255,.75);
+}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hstat .n{font-family:var(--ffh);font-size:32px;color:var(--white)}
+.hstat .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
+
+/* ─── FORM CARD ───────────────────────── */
+.form-card{
+  background:var(--dark2);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:2rem;
+  position:relative;
+}
+.form-card::before{
+  content:'';position:absolute;top:-1px;left:20px;right:20px;height:2px;
+  background:linear-gradient(90deg,transparent,var(--brand),var(--gold),transparent);
+  border-radius:2px;
+}
+.fc-title{
+  font-family:var(--ffh);font-size:22px;letter-spacing:.04em;
+  margin-bottom:.3rem;
+}
+.fc-sub{font-size:12px;color:var(--muted);margin-bottom:1.25rem}
+
+/* Steps */
+.steps{display:flex;gap:0;margin-bottom:1.5rem;border-radius:var(--radius-sm);overflow:hidden}
+.step-item{
+  flex:1;padding:9px 4px;text-align:center;
+  font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);background:var(--dark3);
+  border-right:1px solid var(--border);transition:.2s;
+}
+.step-item:last-child{border-right:none}
+.step-item.active{background:var(--brand);color:var(--white)}
+.step-item.done{background:rgba(34,197,94,.15);color:var(--success)}
+
+/* Service buttons */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:1rem}
+.svc-btn{
+  background:var(--dark3);border:1px solid var(--border);
+  border-radius:var(--radius-sm);padding:.85rem .75rem;
+  cursor:pointer;transition:.2s;text-align:left;
+}
+.svc-btn:hover{border-color:rgba(255,61,0,.5);background:rgba(255,61,0,.05)}
+.svc-btn.sel{border-color:var(--brand);background:rgba(255,61,0,.08)}
+.svc-btn .icon{font-size:22px;display:block;margin-bottom:.35rem}
+.svc-btn .name{font-size:12px;font-weight:600;color:var(--white)}
+.svc-btn .desc{font-size:10px;color:var(--muted);margin-top:2px}
+
+/* Form fields */
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.frow.full{grid-template-columns:1fr}
+.fg{display:flex;flex-direction:column;gap:4px}
+.fg label{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{
+  font-family:var(--ff);font-size:13px;
+  background:var(--dark3);color:var(--white);
+  border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:9px 12px;width:100%;transition:.2s;
+}
+input:focus,select:focus,textarea:focus{
+  outline:none;border-color:var(--brand);background:rgba(255,61,0,.04);
+}
+select option{background:var(--dark2)}
+textarea{resize:vertical;min-height:72px}
+.btn-row{display:flex;gap:8px;margin-top:1.25rem;justify-content:flex-end}
+.btn{
+  font-family:var(--ff);font-size:13px;font-weight:600;
+  padding:10px 20px;border-radius:var(--radius-sm);
+  cursor:pointer;transition:.15s;border:1px solid var(--border);
+  background:var(--dark3);color:rgba(255,255,255,.75);
+}
+.btn:hover{background:var(--border);color:var(--white)}
+.btn.primary{
+  background:var(--brand);color:var(--white);border-color:var(--brand);
+}
+.btn.primary:hover{background:var(--brand-dark)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* ─── SCORE ───────────────────────────── */
+.score-wrap{text-align:center;padding:.75rem 0}
+.score-ring{width:110px;height:110px;margin:0 auto 1rem;position:relative}
+.score-ring svg{transform:rotate(-90deg)}
+.score-num{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:var(--ffh);font-size:36px;color:var(--white);
+}
+.score-lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tier-badge{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;
+  padding:4px 14px;border-radius:20px;text-transform:uppercase;margin:.5rem auto;
+}
+.tier-hot{background:rgba(255,61,0,.2);color:var(--brand);border:1px solid rgba(255,61,0,.4)}
+.tier-warm{background:rgba(255,183,0,.15);color:var(--gold);border:1px solid rgba(255,183,0,.3)}
+.tier-cool{background:rgba(100,100,100,.15);color:var(--muted);border:1px solid var(--border)}
+.ai-insight{
+  font-size:12px;color:rgba(255,255,255,.65);line-height:1.6;
+  background:var(--dark3);border:1px solid var(--border);
+  border-radius:var(--radius-sm);padding:.85rem 1rem;margin:.85rem 0;
+  text-align:left;
+}
+.done-msg{text-align:center;padding:.5rem 0}
+.done-msg h2{font-family:var(--ffh);font-size:30px;letter-spacing:.03em;margin-bottom:.4rem}
+.done-msg h2 span{color:var(--brand)}
+.done-msg p{font-size:12px;color:var(--muted);line-height:1.6}
+.wa-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#25D366;color:var(--white);
+  font-family:var(--ff);font-size:13px;font-weight:600;
+  padding:10px 20px;border-radius:var(--radius-sm);
+  text-decoration:none;margin-top:1rem;transition:.2s;border:none;cursor:pointer;
+}
+.wa-btn:hover{background:#1ebe5d}
+
+/* ─── BRANDS ──────────────────────────── */
+.brands-section{padding:3rem 2rem;background:var(--dark2);border-top:1px solid var(--border)}
+.sec-label{
+  text-align:center;font-size:11px;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;
+}
+.brands-row{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 3rem;
+  max-width:1000px;margin:0 auto;
+}
+.brand-name{
+  font-size:14px;font-weight:600;color:rgba(255,255,255,.35);
+  letter-spacing:.05em;text-transform:uppercase;transition:.2s;
+}
+.brand-name:hover{color:rgba(255,255,255,.7)}
+
+/* ─── SERVICES SECTION ────────────────── */
+.services-section{padding:5rem 2rem;max-width:1200px;margin:0 auto}
+.sec-title{font-family:var(--ffh);font-size:clamp(32px,4vw,52px);letter-spacing:.03em;text-align:center;margin-bottom:.5rem}
+.sec-title span{color:var(--brand)}
+.sec-desc{text-align:center;font-size:14px;color:var(--muted);margin-bottom:3rem;max-width:500px;margin-inline:auto}
+.svcs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.svc-card{
+  background:var(--dark2);border:1px solid var(--border);
+  border-radius:var(--radius);padding:1.75rem;
+  transition:.2s;position:relative;overflow:hidden;
+}
+.svc-card::after{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--brand);transform:scaleX(0);transform-origin:left;transition:.3s;
+}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-card:hover{border-color:rgba(255,61,0,.3);transform:translateY(-2px)}
+.svc-card .card-icon{font-size:32px;margin-bottom:1rem}
+.svc-card h3{font-size:16px;font-weight:700;margin-bottom:.5rem}
+.svc-card p{font-size:13px;color:var(--muted);line-height:1.6}
+.svc-tag{
+  display:inline-block;font-size:10px;font-weight:600;letter-spacing:.06em;
+  background:rgba(255,61,0,.1);color:var(--brand);
+  padding:3px 10px;border-radius:4px;margin-top:.75rem;text-transform:uppercase;
+}
+
+/* ─── PROOF OF WORK ───────────────────── */
+.proof-section{
+  padding:5rem 2rem;
+  background:linear-gradient(180deg,var(--dark) 0%,var(--dark2) 100%);
+  border-top:1px solid var(--border);
+}
+.proof-inner{max-width:1200px;margin:0 auto}
+.proof-header{text-align:center;margin-bottom:3rem}
+.insta-embed-wrap{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;
+  max-width:900px;margin:0 auto;
+}
+.insta-card{
+  background:var(--dark3);border:1px solid var(--border);
+  border-radius:var(--radius);overflow:hidden;transition:.2s;
+}
+.insta-card:hover{border-color:rgba(255,61,0,.4);transform:translateY(-2px)}
+.insta-preview{
+  aspect-ratio:1;background:var(--dark);display:flex;align-items:center;justify-content:center;
+  font-size:40px;position:relative;overflow:hidden;
+}
+.insta-preview img{width:100%;height:100%;object-fit:cover}
+.insta-overlay{
+  position:absolute;inset:0;background:rgba(0,0,0,.4);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;transition:.2s;
+}
+.insta-card:hover .insta-overlay{opacity:1}
+.play-icon{width:48px;height:48px;background:var(--brand);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.insta-footer{padding:.75rem 1rem}
+.insta-handle{font-size:11px;font-weight:700;color:rgba(255,255,255,.5);letter-spacing:.06em}
+.insta-desc{font-size:12px;color:rgba(255,255,255,.8);margin-top:2px}
+.insta-cta{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;font-weight:600;color:var(--brand);
+  text-decoration:none;margin-top:.4rem;
+}
+
+/* ─── TESTIMONIALS ────────────────────── */
+.testi-section{padding:5rem 2rem;max-width:1200px;margin:0 auto}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.testi-card{
+  background:var(--dark2);border:1px solid var(--border);
+  border-radius:var(--radius);padding:1.5rem;
+}
+.testi-stars{font-size:13px;color:var(--gold);letter-spacing:2px;margin-bottom:.75rem}
+.testi-text{font-size:13px;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:1rem}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--brand);display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:700;color:var(--white);flex-shrink:0;
+}
+.testi-name{font-size:13px;font-weight:600}
+.testi-brand{font-size:11px;color:var(--muted)}
+
+/* ─── CTA STRIP ───────────────────────── */
+.cta-strip{
+  margin:0 2rem 5rem;
+  background:linear-gradient(135deg,var(--brand) 0%,#FF6B35 50%,var(--brand-dark) 100%);
+  border-radius:var(--radius);padding:3rem 2.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:1.5rem;
+  max-width:1160px;margin-inline:auto;
+}
+.cta-strip h2{font-family:var(--ffh);font-size:clamp(26px,3.5vw,44px);letter-spacing:.03em;max-width:500px}
+.cta-strip-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-white{
+  font-family:var(--ff);font-size:14px;font-weight:700;
+  background:var(--white);color:var(--brand);
+  border:none;padding:12px 28px;border-radius:8px;cursor:pointer;transition:.2s;
+  text-decoration:none;
+}
+.btn-white:hover{background:var(--light)}
+.btn-outline-w{
+  font-family:var(--ff);font-size:14px;font-weight:600;
+  background:transparent;color:var(--white);
+  border:2px solid rgba(255,255,255,.5);padding:12px 28px;border-radius:8px;cursor:pointer;transition:.2s;
+  text-decoration:none;
+}
+.btn-outline-w:hover{background:rgba(255,255,255,.1);border-color:var(--white)}
+
+/* ─── FOOTER ──────────────────────────── */
+footer{
+  background:var(--dark2);border-top:1px solid var(--border);
+  padding:2.5rem 2rem;text-align:center;
+}
+.footer-logo{height:28px;margin-bottom:.75rem;opacity:.7}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem 1.5rem;margin-bottom:1rem}
+.footer-links a{font-size:12px;color:var(--muted);text-decoration:none;transition:.15s}
+.footer-links a:hover{color:var(--white)}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.25)}
+
+/* ─── NOTIFY BAR ──────────────────────── */
+.notify{
+  position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;
+  background:var(--dark2);border:1px solid var(--border);
+  border-radius:var(--radius-sm);padding:.75rem 1.25rem;
+  font-size:13px;color:var(--white);max-width:300px;
+  transform:translateY(80px);opacity:0;transition:.3s;pointer-events:none;
+}
+.notify.show{transform:translateY(0);opacity:1}
+.notify.ok{border-color:var(--success);color:var(--success)}
+.notify.err{border-color:var(--brand);color:var(--brand)}
+
+/* ─── GEO CHIP ────────────────────────── */
+.geo-chip{
+  display:none;align-items:center;gap:6px;
+  font-size:11px;color:var(--muted);margin-bottom:1rem;
+}
+.geo-dot{width:6px;height:6px;border-radius:50%;background:var(--success)}
+
+/* ─── RESPONSIVE ──────────────────────── */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2.5rem}
+  .hero{min-height:auto;padding-bottom:3rem}
+  nav{padding:.75rem 1rem}
+  .nav-tag{display:none}
+}
+@media(max-width:600px){
+  .frow{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.25rem}
+  .cta-strip{padding:2rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.myhaulstore.com/media/new-logo/MHS-LOGO-header.png" alt="My Haul Store" onerror="this.style.display='none'"/>
+    <span style="font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.05em">MY HAUL STORE</span>
+    <span class="nav-tag">THE POWERFUL ADS</span>
+  </div>
+  <a class="nav-cta" href="#lead-form">Get Free Strategy Call</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <div class="hero-badge"><span></span> India's #1 Content & Influencer Agency</div>
+      <h1>
+        CONTENT THAT<br/>
+        <span class="accent">SELLS.</span><br/>
+        ADS THAT<br/>
+        <span class="gold">SCALE.</span>
+      </h1>
+      <p class="hero-sub">UGC videos, creative ad shoots, influencer marketing & performance campaigns — all under one roof. Trusted by 1500+ brands across India.</p>
+      <div class="hero-pills">
+        <span class="pill">🎬 Ad Shoot Videos</span>
+        <span class="pill">📱 UGC Content</span>
+        <span class="pill">🤝 Influencer Marketing</span>
+        <span class="pill">📈 Performance Marketing</span>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="n">1500+</div><div class="l">Brands Served</div></div>
+        <div class="hstat"><div class="n">30k+</div><div class="l">Creators Network</div></div>
+        <div class="hstat"><div class="n">20Cr+</div><div class="l">Total Reach</div></div>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-card" id="lead-form">
+      <div id="geo-chip" class="geo-chip">
+        <div class="geo-dot"></div>
+        <span id="geo-text">Detecting…</span>
+      </div>
+      <div class="fc-title">GET A FREE STRATEGY CALL</div>
+      <div class="fc-sub">Fill in 60 seconds. Our team calls you within 24 hrs.</div>
+
+      <div class="steps">
+        <div class="step-item active" id="si1">1 · Service</div>
+        <div class="step-item" id="si2">2 · Brand</div>
+        <div class="step-item" id="si3">3 · Contact</div>
+        <div class="step-item" id="si4">4 · Score</div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div id="step1">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.75rem">What do you need?</div>
+        <div class="svc-grid">
+          <div class="svc-btn sel" data-v="ugc_videos" onclick="selectSvc(this)">
+            <span class="icon">📱</span>
+            <div class="name">UGC Videos</div>
+            <div class="desc">Authentic creator content</div>
+          </div>
+          <div class="svc-btn" data-v="ad_shoot" onclick="selectSvc(this)">
+            <span class="icon">🎬</span>
+            <div class="name">Ad Shoot Videos</div>
+            <div class="desc">Studio-grade creatives</div>
+          </div>
+          <div class="svc-btn" data-v="influencer" onclick="selectSvc(this)">
+            <span class="icon">🤝</span>
+            <div class="name">Influencer Marketing</div>
+            <div class="desc">30k+ creator network</div>
+          </div>
+          <div class="svc-btn" data-v="performance" onclick="selectSvc(this)">
+            <span class="icon">📈</span>
+            <div class="name">Performance Marketing</div>
+            <div class="desc">Meta, Google, ROI-driven</div>
+          </div>
+        </div>
+        <div class="fg" style="margin-bottom:1rem">
+          <label>Monthly Budget (INR)</label>
+          <select id="budget">
+            <option value="">Select your budget range</option>
+            <option value="under_10k">Under ₹10,000</option>
+            <option value="10k_50k">₹10,000 – ₹50,000</option>
+            <option value="50k_2l">₹50,000 – ₹2,00,000</option>
+            <option value="2l_5l">₹2,00,000 – ₹5,00,000</option>
+            <option value="5l_plus">₹5,00,000+</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" onclick="goStep(2)">Next — Brand Details →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div id="step2" style="display:none">
+        <div class="frow">
+          <div class="fg"><label>Brand / Company Name</label><input id="company" placeholder="e.g. Mamaearth, YourBrand"/></div>
+          <div class="fg"><label>Industry</label>
+            <select id="industry">
+              <option value="">Select industry</option>
+              <option>E-commerce / D2C</option>
+              <option>Fashion & Apparel</option>
+              <option>Beauty & Personal Care</option>
+              <option>Food & Beverage</option>
+              <option>Health & Wellness</option>
+              <option>SaaS / Tech</option>
+              <option>Real Estate</option>
+              <option>Education</option>
+              <option>Finance / Fintech</option>
+              <option>Retail / FMCG</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow full">
+          <div class="fg"><label>Website / Instagram / Store URL</label><input id="website" placeholder="https://yourbrand.com or @yourbrand"/></div>
+        </div>
+        <div class="frow">
+          <div class="fg"><label>Avg Monthly Revenue</label>
+            <select id="revenue">
+              <option value="">Select range</option>
+              <option value="pre">Pre-revenue / Startup</option>
+              <option value="u10l">Under ₹10L/mo</option>
+              <option value="10_50l">₹10L – ₹50L/mo</option>
+              <option value="50l_1cr">₹50L – ₹1Cr/mo</option>
+              <option value="1cr_plus">₹1Cr+/mo</option>
+            </select>
+          </div>
+          <div class="fg"><label>Run Ads / Influencer Campaigns Before?</label>
+            <select id="ran_before">
+              <option value="">Select</option>
+              <option value="yes_good">Yes — good results</option>
+              <option value="yes_bad">Yes — poor results</option>
+              <option value="no">No — first time</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" onclick="goStep(1)">← Back</button>
+          <button class="btn primary" onclick="goStep(3)">Next — Contact Info →</button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div id="step3" style="display:none">
+        <div class="frow">
+          <div class="fg"><label>Your Full Name</label><input id="fname" placeholder="Name"/></div>
+          <div class="fg"><label>Designation</label><input id="role" placeholder="Founder, Marketing Head…"/></div>
+        </div>
+        <div class="frow">
+          <div class="fg"><label>Email Address</label><input id="email" type="email" placeholder="you@brand.com"/></div>
+          <div class="fg"><label>WhatsApp Number</label><input id="phone" placeholder="+91 9XXXXXXXXX"/></div>
+        </div>
+        <div class="frow full">
+          <div class="fg"><label>What's your #1 goal right now?</label>
+            <textarea id="goal" placeholder="e.g. Scale from ₹20L to ₹1Cr/mo with Meta ads + UGC creatives in 3 months…"></textarea>
+          </div>
+        </div>
+        <div class="frow full">
+          <div class="fg"><label>How did you find us?</label>
+            <select id="source">
+              <option value="">Select</option>
+              <option>Instagram</option>
+              <option>Google Search</option>
+              <option>LinkedIn</option>
+              <option>YouTube</option>
+              <option>Referral / Word of mouth</option>
+              <option>Cold Outreach</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" onclick="goStep(2)">← Back</button>
+          <button class="btn primary" id="submitBtn" onclick="submitLead()">Get My Free Strategy Call 🚀</button>
+        </div>
+      </div>
+
+      <!-- STEP 4 — SCORE -->
+      <div id="step4" style="display:none">
+        <div id="scoring-state" style="text-align:center;padding:2rem 0">
+          <div style="font-size:13px;color:var(--muted);animation:pulse 1s infinite">Analysing your profile with AI…</div>
+        </div>
+        <div id="score-state" style="display:none">
+          <div class="score-wrap">
+            <div class="score-ring">
+              <svg width="110" height="110" viewBox="0 0 110 110">
+                <circle cx="55" cy="55" r="46" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/>
+                <circle id="arc" cx="55" cy="55" r="46" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289"/>
+              </svg>
+              <div class="score-num" id="scoreNum">0</div>
+            </div>
+            <div class="score-lbl">Lead Quality Score / 100</div>
+            <div id="tierBadge" class="tier-badge tier-hot" style="display:inline-block"></div>
+          </div>
+          <div class="ai-insight" id="aiInsight">Generating insight…</div>
+          <div class="done-msg">
+            <h2>YOU'RE IN THE <span>QUEUE</span> 🔥</h2>
+            <p>Our MHS team will reach out within <strong>24 hours</strong> on WhatsApp &amp; email.<br/>In the meantime, check our proof of work below.</p>
+            <a class="wa-btn" href="https://api.whatsapp.com/send/?phone=918904989995&text=Hi+MHS!+I+just+submitted+a+lead+on+your+website.+Let's+talk." target="_blank">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat with MHS on WhatsApp
+            </a>
+          </div>
+          <div style="margin-top:1rem;text-align:center">
+            <button class="btn" style="font-size:12px" onclick="resetForm()">Submit Another Lead</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /form-card -->
+  </div>
+</section>
+
+<!-- BRANDS TICKER -->
+<div class="brands-section">
+  <div class="sec-label">Trusted by India's leading brands</div>
+  <div class="brands-row">
+    <span class="brand-name">Amazon</span>
+    <span class="brand-name">Flipkart</span>
+    <span class="brand-name">Mamaearth</span>
+    <span class="brand-name">Godrej</span>
+    <span class="brand-name">Bajaj</span>
+    <span class="brand-name">PUMA</span>
+    <span class="brand-name">Country Delight</span>
+    <span class="brand-name">Swiggy</span>
+    <span class="brand-name">PolicyBazaar</span>
+    <span class="brand-name">Foxtale</span>
+    <span class="brand-name">Perfora</span>
+    <span class="brand-name">Shopsy</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section">
+  <div class="sec-title">WHAT WE <span>DO BEST</span></div>
+  <div class="sec-desc">Four powerful services. One agency. Unlimited growth.</div>
+  <div class="svcs-grid">
+    <div class="svc-card">
+      <div class="card-icon">📱</div>
+      <h3>UGC Videos</h3>
+      <p>Authentic user-generated content from real creators. Product demos, unboxings, reviews — content that builds trust and drives conversions.</p>
+      <span class="svc-tag">Watch & Shop</span>
+    </div>
+    <div class="svc-card">
+      <div class="card-icon">🎬</div>
+      <h3>Ad Shoot Videos</h3>
+      <p>Studio-grade creative ad production. Scroll-stopping visuals for Meta, YouTube, and OTT — scripted, shot, and edited by our in-house team.</p>
+      <span class="svc-tag">Creative Ads</span>
+    </div>
+    <div class="svc-card">
+      <div class="card-icon">🤝</div>
+      <h3>Influencer Marketing</h3>
+      <p>Access 30,000+ vetted creators across Instagram, YouTube, and more. Nano to celebrity — we match the right voice to your brand.</p>
+      <span class="svc-tag">30k+ Creators</span>
+    </div>
+    <div class="svc-card">
+      <div class="card-icon">📈</div>
+      <h3>Performance Marketing</h3>
+      <p>ROI-obsessed paid media on Meta & Google. We combine data, creative testing, and retargeting to lower your CAC and scale revenue.</p>
+      <span class="svc-tag">Meta · Google</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF OF WORK -->
+<section class="proof-section" id="proof">
+  <div class="proof-inner">
+    <div class="proof-header">
+      <div class="hero-badge" style="margin-bottom:1rem"><span></span> Proof of Work</div>
+      <div class="sec-title">SEE OUR <span>WORK</span></div>
+      <div class="sec-desc">Real campaigns. Real results. Follow us on Instagram for the latest.</div>
+    </div>
+    <div class="insta-embed-wrap">
+      <div class="insta-card">
+        <div class="insta-preview" style="background:#111;color:#555;font-size:14px;flex-direction:column;gap:.5rem">
+          <img src="https://www.myhaulstore.com/media/new-logo/MHS-LOGO-header.png" alt="MHS" style="width:60px;height:auto;opacity:.4"/>
+          <span style="font-size:11px;color:#555">@mhsinfluencers</span>
+          <div class="insta-overlay">
+            <div class="play-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="insta-footer">
+          <div class="insta-handle">@MHSINFLUENCERS</div>
+          <div class="insta-desc">UGC campaigns, ad shoots & influencer collabs</div>
+          <a class="insta-cta" href="https://www.instagram.com/mhsinfluencers/" target="_blank">View on Instagram →</a>
+        </div>
+      </div>
+      <div class="insta-card">
+        <div class="insta-preview" style="background:var(--dark);padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--brand);line-height:1">36M</div>
+            <div style="font-size:12px;color:var(--muted)">Views for Ghadi Cake Campaign</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--gold);line-height:1">1.8M</div>
+            <div style="font-size:12px;color:var(--muted)">Views for Amplicomm Campaign</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--white);line-height:1">250K</div>
+            <div style="font-size:12px;color:var(--muted)">Reach for Stylox Campaign</div>
+          </div>
+        </div>
+        <div class="insta-footer">
+          <div class="insta-handle">CAMPAIGN RESULTS</div>
+          <div class="insta-desc">Measurable outcomes for every client</div>
+          <a class="insta-cta" href="https://www.myhaulstore.com/case-study" target="_blank">View All Case Studies →</a>
+        </div>
+      </div>
+      <div class="insta-card">
+        <div class="insta-preview" style="background:linear-gradient(135deg,#1a0a00,#2d1000);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.05em;color:var(--white);text-align:center;line-height:1.1">YOUTUBE<br/>PROOF OF WORK</div>
+          <div style="font-size:11px;color:var(--muted);text-align:center">Campaign videos & behind the scenes</div>
+          <div class="insta-overlay">
+            <div class="play-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="insta-footer">
+          <div class="insta-handle">YOUTUBE CHANNEL</div>
+          <div class="insta-desc">Full campaign walkthroughs & BTS</div>
+          <a class="insta-cta" href="https://www.youtube.com/@myhaulstore146/videos" target="_blank">Watch on YouTube →</a>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2rem">
+      <a href="https://www.instagram.com/mhsinfluencers/" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;padding:10px 24px;border-radius:8px;text-decoration:none">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Follow @mhsinfluencers for latest work
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div style="text-align:center;margin-bottom:3rem">
+    <div class="sec-title">WHAT BRANDS <span>SAY ABOUT US</span></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"MHS has been our go-to for influencer campaigns for years. They always deliver results that impress us. We believe in them completely for influencer marketing."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">AM</div>
+        <div><div class="testi-name">Amazon Marketing</div><div class="testi-brand">Amazon India</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"MHS helped us with great UGC videos that boosted our sales and got more customers to notice our brand. Always a delight working with them."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:var(--gold);color:var(--dark)">MS</div>
+        <div><div class="testi-name">The Mom Store</div><div class="testi-brand">D2C Brand</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"MHS identified key influencers aligning with our brand's mission and made wonders for our products through their services."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#FF69B4;color:white">ME</div>
+        <div><div class="testi-name">Mamaearth</div><div class="testi-brand">Beauty & Wellness</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Thanks to MHS, our social media engagement has skyrocketed! Their team is proactive, professional, and always delivers outstanding results."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#333">TM</div>
+        <div><div class="testi-name">TailorMan</div><div class="testi-brand">Fashion Brand</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Efficient and effective! MHS managed our influencer marketing campaigns, leaving us with more time to focus on other areas."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#2874F0;color:white">FK</div>
+        <div><div class="testi-name">Flipkart</div><div class="testi-brand">E-commerce Giant</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Incredible results! MHS knows how to find the perfect influencers to boost your brand. Highly recommend to any D2C brand."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#FF6B35">GR</div>
+        <div><div class="testi-name">GlowRoad</div><div class="testi-brand">Social Commerce</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div style="padding:0 2rem;max-width:1200px;margin:0 auto 5rem">
+  <div class="cta-strip">
+    <h2>READY TO SCALE YOUR BRAND?</h2>
+    <div class="cta-strip-btns">
+      <a href="#lead-form" class="btn-white">Get Free Strategy Call</a>
+      <a href="https://api.whatsapp.com/send/?phone=918904989995&text=Hi+MHS!+I+want+to+discuss+my+brand+marketing." target="_blank" class="btn-outline-w">WhatsApp Us Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <img src="https://www.myhaulstore.com/media/new-logo/MHS-LOGO-header.png" alt="My Haul Store" class="footer-logo" onerror="this.style.display='none'"/>
+  <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.12em;color:rgba(255,255,255,.5);margin-bottom:1rem">MY HAUL STORE — THE POWERFUL ADS</div>
+  <div class="footer-links">
+    <a href="https://www.myhaulstore.com/" target="_blank">Website</a>
+    <a href="https://www.instagram.com/mhsinfluencers/" target="_blank">Instagram</a>
+    <a href="https://www.youtube.com/@myhaulstore146/videos" target="_blank">YouTube</a>
+    <a href="https://api.whatsapp.com/send/?phone=918904989995" target="_blank">WhatsApp</a>
+    <a href="https://www.myhaulstore.com/case-study" target="_blank">Case Studies</a>
+    <a href="mailto:contact@myhaulstore.com">Email Us</a>
+  </div>
+  <div class="footer-copy">© 2025 My Haul Store · Gold Hill Square, Hosur Road, Bengaluru, Karnataka 560068 · +91 8904989995</div>
+</footer>
+
+<!-- NOTIFY -->
+<div class="notify" id="notify"></div>
+
+<script>
+/* ═══════════════════════════════════════════════════
+   CONFIG — Replace before going live
+   ═══════════════════════════════════════════════════ */
+const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';
+const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
+const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';
+const SHEETDB_API_URL     = 'YOUR_SHEETDB_URL'; // optional
+
+/* ═══════════════════════════════════════════════════
+   STATE
+   ═══════════════════════════════════════════════════ */
+let currentStep = 1;
+let selectedService = 'ugc_videos';
+let geoData = {};
+let allLeads = JSON.parse(localStorage.getItem('mhs_leads')||'[]');
+
+/* ═══════════════════════════════════════════════════
+   GEO DETECTION — ipapi.co (free, no key needed)
+   ═══════════════════════════════════════════════════ */
+(async function detectGeo(){
+  try{
+    const r = await fetch('https://ipapi.co/json/');
+    const d = await r.json();
+    geoData = {city:d.city,country:d.country_name,region:d.region,tz:d.timezone,ip:d.ip};
+    const chip = document.getElementById('geo-chip');
+    document.getElementById('geo-text').textContent = `${d.city}, ${d.country_name}`;
+    chip.style.display = 'flex';
+  }catch(e){}
+})();
+
+/* ═══════════════════════════════════════════════════
+   FORM NAVIGATION
+   ═══════════════════════════════════════════════════ */
+function selectSvc(el){
+  document.querySelectorAll('.svc-btn').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');
+  selectedService = el.dataset.v;
+}
+
+function goStep(n){
+  if(n===2 && !document.getElementById('budget').value){
+    showNotify('Please select your budget range','err'); return;
+  }
+  if(n===3){
+    if(!document.getElementById('company').value.trim()) {showNotify('Please enter your brand name','err'); return;}
+    if(!document.getElementById('industry').value)       {showNotify('Please select your industry','err'); return;}
+  }
+  document.getElementById('step'+currentStep).style.display='none';
+  currentStep = n;
+  document.getElementById('step'+n).style.display='block';
+  updateSteps();
+  document.getElementById('lead-form').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+function updateSteps(){
+  const labels = ['Service','Brand','Contact','Score'];
+  for(let i=1;i<=4;i++){
+    const el = document.getElementById('si'+i);
+    if(i < currentStep) {el.className='step-item done'; el.textContent='✓ '+labels[i-1]}
+    else if(i===currentStep) {el.className='step-item active'; el.textContent=i+' · '+labels[i-1]}
+    else {el.className='step-item'; el.textContent=i+' · '+labels[i-1]}
+  }
+}
+
+/* ═══════════════════════════════════════════════════
+   SUBMIT
+   ═══════════════════════════════════════════════════ */
+async function submitLead(){
+  const name  = document.getElementById('fname').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  if(!name)               {showNotify('Please enter your name','err'); return;}
+  if(!email||!/\S+@\S+\.\S+/.test(email)) {showNotify('Please enter a valid email','err'); return;}
+  if(!phone)              {showNotify('Please enter your WhatsApp number','err'); return;}
+
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = 'Submitting…'; btn.disabled = true;
+
+  const lead = {
+    id: Date.now(),
+    ts: new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}),
+    name, email, phone,
+    role:     document.getElementById('role').value,
+    company:  document.getElementById('company').value,
+    industry: document.getElementById('industry').value,
+    website:  document.getElementById('website').value,
+    service:  selectedService,
+    budget:   document.getElementById('budget').value,
+    revenue:  document.getElementById('revenue').value,
+    ran_before: document.getElementById('ran_before').value,
+    goal:     document.getElementById('goal').value,
+    source:   document.getElementById('source').value,
+    geo:      geoData
+  };
+  lead.score = scoreLead(lead);
+  lead.tier  = lead.score>=75?'Hot':lead.score>=50?'Warm':'Cool';
+
+  allLeads.unshift(lead);
+  try{localStorage.setItem('mhs_leads', JSON.stringify(allLeads.slice(0,200)));}catch(e){}
+
+  goStep(4);
+  await Promise.allSettled([sendEmail(lead), saveToSheet(lead)]);
+  await showScore(lead);
+}
+
+/* ═══════════════════════════════════════════════════
+   LEAD SCORING
+   ═══════════════════════════════════════════════════ */
+function scoreLead(l){
+  const bmap={under_10k:5,'10k_50k':15,'50k_2l':28,'2l_5l':40,'5l_plus':50};
+  const rmap={pre:5,u10l:15,'10_50l':25,'50l_1cr':35,'1cr_plus':45};
+  let s = (bmap[l.budget]||0) + (rmap[l.revenue]||0);
+  if(l.ran_before==='yes_good') s+=5;
+  else if(l.ran_before==='yes_bad') s+=3;
+  if(l.goal&&l.goal.length>40) s+=5;
+  if(l.website&&l.website.length>4) s+=3;
+  if(l.phone&&l.phone.length>8) s+=2;
+  return Math.min(100, s);
+}
+
+/* ═══════════════════════════════════════════════════
+   EMAILJS
+   ═══════════════════════════════════════════════════ */
+async function sendEmail(lead){
+  if(EMAILJS_PUBLIC_KEY==='YOUR_PUBLIC_KEY') return;
+  emailjs.init(EMAILJS_PUBLIC_KEY);
+  return emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID,{
+    to_name:    'MHS Team',
+    lead_name:  lead.name,
+    lead_email: lead.email,
+    lead_phone: lead.phone,
+    company:    lead.company,
+    service:    lead.service.replace(/_/g,' '),
+    budget:     lead.budget.replace(/_/g,' '),
+    industry:   lead.industry,
+    goal:       lead.goal||'Not specified',
+    score:      lead.score,
+    tier:       lead.tier,
+    city:       lead.geo.city||'Unknown',
+    timestamp:  lead.ts
+  });
+}
+
+/* ═══════════════════════════════════════════════════
+   SHEETDB (optional Google Sheets CRM)
+   ═══════════════════════════════════════════════════ */
+async function saveToSheet(lead){
+  if(SHEETDB_API_URL==='YOUR_SHEETDB_URL') return;
+  return fetch(SHEETDB_API_URL,{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({data:[{
+      Timestamp:lead.ts, Name:lead.name, Email:lead.email, Phone:lead.phone,
+      Company:lead.company, Industry:lead.industry, Service:lead.service,
+      Budget:lead.budget, Revenue:lead.revenue, Score:lead.score, Tier:lead.tier,
+      City:lead.geo.city||'', Source:lead.source, Goal:lead.goal
+    }]})
+  });
+}
+
+/* ═══════════════════════════════════════════════════
+   SCORE ANIMATION + AI INSIGHT
+   ═══════════════════════════════════════════════════ */
+async function showScore(lead){
+  await new Promise(r=>setTimeout(r,1800));
+  document.getElementById('scoring-state').style.display='none';
+  document.getElementById('score-state').style.display='block';
+
+  // Animate ring
+  const arc = document.getElementById('arc');
+  const display = document.getElementById('scoreNum');
+  const circ = 289;
+  let cur = 0;
+  const interval = setInterval(()=>{
+    cur = Math.min(cur+2, lead.score);
+    display.textContent = cur;
+    arc.style.strokeDashoffset = circ - (circ * cur / 100);
+    arc.style.stroke = lead.score>=75?'var(--brand)':lead.score>=50?'var(--gold)':'#666';
+    if(cur>=lead.score) clearInterval(interval);
+  },18);
+
+  // Tier badge
+  const tb = document.getElementById('tierBadge');
+  if(lead.score>=75)     {tb.className='tier-badge tier-hot'; tb.textContent='🔥 Hot Lead'}
+  else if(lead.score>=50){tb.className='tier-badge tier-warm';tb.textContent='⚡ Warm Lead'}
+  else                   {tb.className='tier-badge tier-cool';tb.textContent='❄ Cool Lead'}
+
+  // AI Insight
+  getAIInsight(lead);
+}
+
+async function getAIInsight(lead){
+  const el = document.getElementById('aiInsight');
+  try{
+    const res = await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:'claude-sonnet-4-20250514',
+        max_tokens:1000,
+        messages:[{
+          role:'user',
+          content:`You are a senior sales qualifier at My Haul Store (MHS), India's top influencer & content marketing agency based in Bangalore. MHS specialises in UGC videos, creative ad shoots, influencer marketing (30k+ creators), and performance marketing. Their clients include Amazon, Flipkart, Mamaearth, Godrej, Bajaj, PUMA.
+
+New lead details:
+- Service needed: ${lead.service.replace(/_/g,' ')}
+- Industry: ${lead.industry}
+- Monthly budget: ${lead.budget.replace(/_/g,' ')}
+- Revenue stage: ${lead.revenue}
+- Previous campaigns: ${lead.ran_before}
+- Goal: ${lead.goal||'not stated'}
+- Lead score: ${lead.score}/100 (${lead.tier})
+- Location: ${lead.geo.city||'India'}
+
+Write exactly 2 sentences for the MHS sales team:
+1. Why this lead is a good/moderate/weak fit (be specific to their industry + service + budget)
+2. The single most important next action the sales team should take in the next 24 hours
+
+Be direct, actionable, India-market aware. No generic fluff.`
+        }]
+      })
+    });
+    const data = await res.json();
+    el.textContent = (data.content&&data.content[0]&&data.content[0].text)||fallbackInsight(lead);
+  }catch(e){
+    el.textContent = fallbackInsight(lead);
+  }
+}
+
+function fallbackInsight(l){
+  if(l.score>=75) return `High-value ${l.industry} brand with strong budget — prioritise a same-day WhatsApp call and share the most relevant UGC/ad case study from your portfolio. Strike while intent is hot.`;
+  if(l.score>=50) return `Mid-funnel lead with growth potential — send a personalised email with 2–3 MHS case studies matching their industry, then follow up on WhatsApp within 48 hours.`;
+  return `Early-stage lead — add to email nurture sequence with MHS's startup package deck, and revisit in 2 weeks when budget may be clearer.`;
+}
+
+/* ═══════════════════════════════════════════════════
+   NOTIFY
+   ═══════════════════════════════════════════════════ */
+function showNotify(msg, type='ok'){
+  const el = document.getElementById('notify');
+  el.textContent = msg;
+  el.className = `notify show ${type}`;
+  setTimeout(()=>el.classList.remove('show'),3200);
+}
+
+/* ═══════════════════════════════════════════════════
+   RESET
+   ═══════════════════════════════════════════════════ */
+function resetForm(){
+  currentStep = 1;
+  for(let i=1;i<=4;i++) document.getElementById('step'+i).style.display=i===1?'block':'none';
+  document.getElementById('scoring-state').style.display='block';
+  document.getElementById('score-state').style.display='none';
+  document.getElementById('submitBtn').textContent='Get My Free Strategy Call 🚀';
+  document.getElementById('submitBtn').disabled=false;
+  ['budget','company','industry','website','revenue','ran_before','fname','email','phone','role','goal','source']
+    .forEach(id=>{ const e=document.getElementById(id); if(e) e.value=''; });
+  updateSteps();
+}
+</script>
+</body>
+</html>
