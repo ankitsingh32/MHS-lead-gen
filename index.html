@@ -589,7 +589,7 @@ footer{
             <div class="score-lbl">Lead Quality Score / 100</div>
             <div id="tierBadge" class="tier-badge tier-hot" style="display:inline-block"></div>
           </div>
-          <div class="ai-insight" id="aiInsight">Generating insight…</div>
+          <div class="ai-insight" id="aiInsight">Preparing lead insight…</div>
           <div class="done-msg">
             <h2>YOU'RE IN THE <span>QUEUE</span> 🔥</h2>
             <p>Our MHS team will reach out within <strong>24 hours</strong> on WhatsApp &amp; email.<br/>In the meantime, check our proof of work below.</p>
@@ -978,7 +978,7 @@ async function saveToSheet(lead){
 }
 
 /* ═══════════════════════════════════════════════════
-   SCORE ANIMATION + AI INSIGHT
+   SCORE ANIMATION + LEAD INSIGHT
    ═══════════════════════════════════════════════════ */
 async function showScore(lead){
   await new Promise(r=>setTimeout(r,1800));
@@ -1004,46 +1004,13 @@ async function showScore(lead){
   else if(lead.score>=50){tb.className='tier-badge tier-warm';tb.textContent='⚡ Warm Lead'}
   else                   {tb.className='tier-badge tier-cool';tb.textContent='❄ Cool Lead'}
 
-  // AI Insight
+  // Local lead insight
   getAIInsight(lead);
 }
 
-async function getAIInsight(lead){
+function getAIInsight(lead){
   const el = document.getElementById('aiInsight');
-  try{
-    const res = await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({
-        model:'claude-sonnet-4-20250514',
-        max_tokens:1000,
-        messages:[{
-          role:'user',
-          content:`You are a senior sales qualifier at My Haul Store (MHS), India's top influencer & content marketing agency based in Bangalore. MHS specialises in UGC videos, creative ad shoots, influencer marketing (30k+ creators), and performance marketing. Their clients include Amazon, Flipkart, Mamaearth, Godrej, Bajaj, PUMA.
-
-New lead details:
-- Service needed: ${lead.service.replace(/_/g,' ')}
-- Industry: ${lead.industry}
-- Monthly budget: ${lead.budget.replace(/_/g,' ')}
-- Revenue stage: ${lead.revenue}
-- Previous campaigns: ${lead.ran_before}
-- Goal: ${lead.goal||'not stated'}
-- Lead score: ${lead.score}/100 (${lead.tier})
-- Location: ${lead.geo.city||'India'}
-
-Write exactly 2 sentences for the MHS sales team:
-1. Why this lead is a good/moderate/weak fit (be specific to their industry + service + budget)
-2. The single most important next action the sales team should take in the next 24 hours
-
-Be direct, actionable, India-market aware. No generic fluff.`
-        }]
-      })
-    });
-    const data = await res.json();
-    el.textContent = (data.content&&data.content[0]&&data.content[0].text)||fallbackInsight(lead);
-  }catch(e){
-    el.textContent = fallbackInsight(lead);
-  }
+  el.textContent = fallbackInsight(lead);
 }
 
 function fallbackInsight(l){
